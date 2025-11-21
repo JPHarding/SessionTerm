@@ -1,0 +1,18 @@
+[project]
+name = "SessionTerm"
+version = "0.3"
+description = "You can use this for sessionised terminals"
+readme = ""
+requires-python = ">=3.6"
+authors = [{ name = "Juan-Paul Harding" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+exclude = ["bakups*", "pack-dist*"]
